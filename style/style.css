@@ -1,0 +1,211 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/* header section  */
+.secondary-bg{
+    background-color: #FFF8F3;
+}
+header{
+    background-image: url('/images/developer.png'),url('../images/header_bg.png');
+    background-repeat: no-repeat;
+    background-position: top left , bottom right;
+    
+}
+#navbar{
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+    
+}
+.title{
+    font-size: 45px;
+    font-weight: 800;
+     margin-left: 100px;
+     margin-top: 50px;
+}
+.primary-text{
+    color: #FD6E0A;
+}
+
+.navbar-list{
+    font-size: 30px;
+    font-weight: 800;
+     margin-right: 100px;
+     margin-top: 50px;
+     text-decoration: none;
+}
+
+.list,li,a{
+    display: flex;
+    padding: 10px;
+    margin: 5px;
+    text-decoration: none;
+}
+
+.btn{
+   
+   width: 200px;
+   height: 50px;
+   padding: 18 px;
+   background-color: #FD6E0A;
+   color: white;
+   border: none;
+}
+.btn-sty{
+    margin-top: 20px;
+    justify-content: left;
+}
+
+.banner-section{
+    display: flex;
+    justify-content:space-between;
+      gap: 20px; 
+    flex-direction: row;
+    /* margin: auto; */  
+}
+
+.ban-title{
+    margin: auto;
+    padding: auto;
+}
+
+h4,h1{
+    font-size: 30px;
+    margin-bottom: 10px;
+    gap: 20px;
+}
+
+/* main section style  */
+main{
+    max-width: 1140px;
+    margin: 0 auto;
+}
+.about{
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 100px;
+    padding: 130px 150px;
+    
+}
+.section-title{
+    font-family: Open Sans;
+    font-size: 40px;
+    padding: 10px;
+}
+
+.section-description{
+    font-family: Open Sans;
+    font-size:  15px;
+    color: #000000;
+    /* padding: 10px; */
+}
+
+.about-items{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.item{
+    font-family: Open Sans; 
+    color: #000000;
+    margin-bottom: 5px;
+}
+.item-description{
+   font-family: Open Sans;
+    font-size:15px;
+    font-weight: bolder;    
+}
+
+.heading-title,.paraparag-description{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 40px;   
+}
+
+.parant{
+    font-size: medium;
+    font-weight: small;
+}
+
+.skills-container{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.skill{
+
+    padding: 10px;
+    margin: 20px;
+    box-shadow: 0px 6px 50px 0px #FFFFFF;
+    border-radius: 10px;
+    
+}
+
+
+/* resume part style */
+.section-title{
+    text-align: center;
+}
+
+.resume-container{
+    display: flex;
+    gap: 60px;
+    margin: 30px;
+    padding: 30px;
+}
+.resume-column-title{
+    margin-bottom: 30px;
+}
+.experience{
+    margin-bottom:50px;
+}
+
+.btn-sty{
+    text-align: center;  
+    margin-bottom: 30px;
+}
+
+/* footer style */
+ .footer1{
+  
+     max-width: 1140px;
+    margin: 0 auto;
+    padding: 80px 100px;
+   
+ }
+.foot{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.title-section{
+    font-family: sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+   margin-top: 20px;
+   
+}
+p{
+      margin-left: 10px;
+      font-size: 15px;
+    margin-top: 20px;
+}
+.icon-section{
+    display: flex;
+     margin-top: 20px;
+}
+
+.frm{
+    width: 500px;
+    height: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.bnt1{
+    border-radius: 5px;
+}
